@@ -19,3 +19,5 @@ Our standard procedure is to use Github in conjunction with Overleaf
 ### Push/Pull to Github
 You may not always have something to pull, but Overleaf will tell you. When pushing, add an informative message!
 ![github push](https://raw.githubusercontent.com/labordynamicsinstitute/ldi-lab-standards/6597812917741075be6ae663ba7cbd580660071a/media/overleaf-pic3.png)
+
+> Note that the pushed content will be tagged as belonging to the person who first created the Overleaf document!
