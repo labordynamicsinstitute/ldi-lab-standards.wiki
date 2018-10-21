@@ -21,3 +21,6 @@ You may not always have something to pull, but Overleaf will tell you. When push
 ![github push](https://raw.githubusercontent.com/labordynamicsinstitute/ldi-lab-standards/6597812917741075be6ae663ba7cbd580660071a/media/overleaf-pic3.png)
 
 > Note that the pushed content will be tagged as belonging to the person who first created the Overleaf document!
+
+# Advanced document editing
+Because the primary location of the document is on Github, you can also clone the repo and edit the document on your desktop, using your favorite desktop LaTeX editor. Your choice!
