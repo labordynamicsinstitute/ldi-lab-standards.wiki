@@ -43,7 +43,7 @@ We strongly suggest using a Bibtex (possibly Biblatex) based bibliography.
 ## Procedures
 - Write the bib file to your document repository, or refer to a common bib library shared across projects
 - Bib(La)TeX can reference multiple databases
-- Biblatex
+- Biblatex ([cheatsheet](http://tug.ctan.org/info/biblatex-cheatsheet/biblatex-cheatsheet.pdf))
   - can use remote libraries (caution: somewhat iffy on Overleaf)
   - allows for more fine-grained control over citations
   - uses the more modern and commonly used  CSL library for layout of references, but is not compliant with all journals
